@@ -8,8 +8,9 @@ import { fileURLToPath } from 'node:url';
 
 const app = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'app');
 const read = f => fs.readFileSync(path.join(app, f), 'utf8');
-// Every file of the app except the service worker, the data (laid out by the pipeline) and the 404 page with its script.
-const NOT_SHELL = new Set(['sw.js', '404.html', 'notfound.js']);
+// Every file of the app except the service worker, the data (laid out by the pipeline), the 404 page with its script,
+// and the Impressum, which is a page of its own and not needed offline.
+const NOT_SHELL = new Set(['sw.js', '404.html', 'notfound.js', 'impressum']);
 function listShell(dir = '') {
   return fs.readdirSync(path.join(app, dir), { withFileTypes: true }).flatMap(d => {
     const rel = dir ? dir + '/' + d.name : d.name;
