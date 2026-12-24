@@ -80,6 +80,7 @@ test('the locales hold no code that does anything: plain data only', () => {
 
 test('the Impressum page exists, has no script, no inline style and no event handler attributes', () => {
   const html = read('impressum/index.html');
+  assert.match(read('index.html'), /href="impressum\/"/, 'the footer of index.html links the Impressum');
   assert.ok(!/<script[\s>]/i.test(html), '<script>');
   assert.ok(!/<style[\s>]/i.test(html), 'inline <style>');
   assert.ok(!/\sstyle\s*=/i.test(html), 'style attribute');
