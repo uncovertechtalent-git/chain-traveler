@@ -77,3 +77,16 @@ test('the locales hold no code that does anything: plain data only', () => {
     assert.ok(!/\b(import|require|eval|fetch|function)\b|=>|new Function/.test(js), f + ': code in a locale');
   }
 });
+
+test('the Impressum page exists, has no script, no inline style and no event handler attributes', () => {
+  const html = read('impressum/index.html');
+  assert.ok(!/<script[\s>]/i.test(html), '<script>');
+  assert.ok(!/<style[\s>]/i.test(html), 'inline <style>');
+  assert.ok(!/\sstyle\s*=/i.test(html), 'style attribute');
+  assert.ok(!/\son[a-z]+\s*=/i.test(html), 'event handler attribute');
+  for (const m of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
+    if (/^mailto:/.test(m[1])) continue;
+    if (/^(https?:)?\/\//.test(m[1])) assert.fail('external resource: ' + m[1]);
+    assert.ok(fs.existsSync(path.join(app, m[1])), 'missing: ' + m[1]);
+  }
+});
