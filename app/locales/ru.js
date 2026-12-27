@@ -203,6 +203,7 @@ export default {
   // ---- footer
   'foot': 'Расписание: {publisher}, {license}. Станций: {stations}, соединений: {connections}, период {first} – {last}. Только плановое время, без задержек и ремонтных работ. Перед поездкой проверьте маршрут в DB Navigator.',
   'foot.map': 'Карта: Natural Earth (общественное достояние).',
+  'foot.privacy': 'Конфиденциальность',
 
   // ---- units. {n} is a number
   'unit.h': 'ч',

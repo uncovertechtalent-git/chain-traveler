@@ -193,6 +193,7 @@ export default {
   // ---- footer
   'foot': 'Dienstregeling: {publisher}, {license}. {stations} stations, {connections} verbindingen, {first} tot {last}. Alleen geplande tijden, geen vertragingen of werkzaamheden. Controleer je reis in DB Navigator voordat je vertrekt.',
   'foot.map': 'Kaart: Natural Earth (publiek domein).',
+  'foot.privacy': 'Privacy',
 
   // ---- units. {n} is a number
   'unit.h': 'u',

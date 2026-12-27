@@ -16,7 +16,7 @@
   </header>
   <main>
     <section class="card">
-      <p><strong>Short version.</strong> Chain Traveler has no account, no cookies, no analytics, and no advertising. Trips are planned on your device. Your position, your stations, and your trips are never sent to me or to anyone else by the app. The host receives your IP address to deliver the app and the timetable, and my access logs do not record it.</p>
+      <p><strong>Short version.</strong> Chain Traveler has no account, no cookies, no analytics script, and no advertising. Trips are planned on your device. Your position, your stations, and your trips are never sent to me or to anyone else by the app. The host receives your IP address to deliver the app and the timetable. I count visits from access logs that do not record it (section 4).</p>
     </section>
     <section class="card">
       <h2 id="verantwortlicher">1. Who is responsible</h2>
@@ -60,8 +60,8 @@
     <section class="card">
       <h2 id="email">6. Email</h2>
       <p>If you write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a>, I receive your address, the message, and the time you sent it. I use them to answer you. The legal basis is Article 6(1)(f) GDPR, my interest in answering the people who write to me, and Article 6(1)(b) where you ask about a contract. I keep the message as long as I need it to handle your request, and longer only where a legal retention duty applies. Mail for this address is handled by mailbox.org, a service of Heinlein Hosting GmbH, Berlin, Germany. Its servers are in Germany. I read it there and through a mail program on a server that I operate in Germany. Mail moved to mailbox.org on 2026-12-07; older messages are also in a mailbox at Google until I close it.</p>
-      <p>That server is backed up to storage of mine in Germany and, encrypted, to Amazon Web Services in Frankfurt. The backups can hold parts of a message, such as the addresses, the subject, and the first lines, for some time after I delete it.</p>
-      <p>I use an AI assistant, Claude by Anthropic, for some of this work, such as sorting messages and drafting answers. It can read the mailbox for this. Anthropic Ireland, Limited is the contracting company, and the data is stored in the United States. I read and send every answer myself.</p>
+      <p>The mail program's data is backed up to storage of mine in Germany and, encrypted, to Amazon Web Services in Frankfurt. The backups can hold parts of a message, such as the addresses, the subject, and the first lines, for at most eighteen months after I delete it.</p>
+      <p>I use an AI assistant, Claude by Anthropic, for some of this work, such as sorting messages and drafting answers. It can read the mailbox for this. Its session logs on my computer can quote a message. Anthropic Ireland, Limited is the contracting company, and the data is stored in the United States. On 2026-12-27 the account setting that lets Anthropic train its models on these sessions was off. With it off, Anthropic states that it keeps a session for 30 days. Its own privacy policy applies. I read and send every answer myself.</p>
     </section>
     <section class="card">
       <h2 id="recipients">7. Recipients and transfers outside the EU</h2>
@@ -72,7 +72,7 @@
       <tr><td>Amazon Web Services EMEA SARL (Luxembourg) with Amazon Web Services, Inc. (USA): CloudFront, S3, Route 53, and the encrypted backups of my server (section 6)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Amazon Web Services, Inc. is a covered entity of Amazon.com, Inc., status Active on 2026-10-19. The AWS Service Terms also include the Standard Contractual Clauses.</td></tr>
       <tr><td>Heinlein Hosting GmbH (Germany): mail with mailbox.org</td><td>Processor</td><td>No transfer: the servers are in Germany.</td></tr>
       <tr><td>Google (mail that arrived before 2026-12-07)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Google LLC, status Active on 2026-10-19.</td></tr>
-      <tr><td>Anthropic (AI assistant for email)</td><td>Recipient</td><td>Anthropic's privacy policy names adequacy decisions and the Standard Contractual Clauses.</td></tr>
+      <tr><td>Anthropic Ireland, Limited (Ireland), with Anthropic, PBC (USA): AI assistant for email</td><td>Controller for its own service, under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a></td><td>Section 5 of that policy: adequacy decisions, and the Standard Contractual Clauses where there is none.</td></tr>
       </tbody>
       </table>
       <p>I sell no data and pass none on for advertising.</p>
@@ -88,13 +88,16 @@
       <tr><td>Raw access log without IP address</td><td>Amazon S3</td><td>30 days</td></tr>
       <tr><td>Copy of the raw log</td><td>My server in Germany</td><td>Up to 32 days</td></tr>
       <tr><td>Statistics lines without User-Agent and full referrer</td><td>My server in Germany</td><td>90 days</td></tr>
-      <tr><td>Email</td><td>mailbox.org, my server in Germany, its backups, and the old Google mailbox</td><td>As long as needed to handle your request; in the backups until older ones are deleted (section 6)</td></tr>
+      <tr><td>Email</td><td>mailbox.org, my computer and my server in Germany, and the old Google mailbox</td><td>As long as needed to handle your request (section 6)</td></tr>
+      <tr><td>Parts of an email in backups</td><td>My storage in Germany, and Amazon Web Services in Frankfurt</td><td>At most eighteen months after I delete the email</td></tr>
+      <tr><td>Email that the AI assistant worked on</td><td>Anthropic</td><td>30 days while the training setting is off, as Anthropic states (section 6)</td></tr>
       </tbody>
       </table>
     </section>
     <section class="card">
       <h2 id="rights">9. Your rights</h2>
-      <p>You have the right to access your data (Article 15 GDPR), to have it corrected (Article 16), erased (Article 17), or restricted (Article 18), to receive it in a portable format (Article 20), and to object (Article 21). Where I process data under Article 6(1)(f), you can object at any time on grounds relating to your particular situation (Article 21(1)). Write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a> to use any of these rights.</p>
+      <p>You have the right to access your data (Article 15 GDPR), to have it corrected (Article 16), erased (Article 17), or restricted (Article 18), and to receive it in a portable format (Article 20). Write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a> to use any of these rights.</p>
+      <p><strong>Your right to object.</strong> Where I process data under Article 6(1)(f), you can object at any time on grounds relating to your particular situation (Article 21(1) GDPR). An email is enough.</p>
       <p>I cannot see what the app keeps on your device, and my logs hold nothing that I could match to you. If I hold other data about you, such as an email, Articles 15 to 20 apply to it in full.</p>
     </section>
     <section class="card">

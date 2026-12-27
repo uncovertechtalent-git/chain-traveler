@@ -203,6 +203,7 @@ export default {
   // ---- footer
   'foot': 'Rozkład: {publisher}, {license}. Stacji: {stations}, połączeń: {connections}, {first} – {last}. Tylko godziny planowe, bez opóźnień i prac torowych. Przed podróżą sprawdź trasę w DB Navigator.',
   'foot.map': 'Mapa: Natural Earth (domena publiczna).',
+  'foot.privacy': 'Prywatność',
 
   // ---- units. {n} is a number
   'unit.h': 'godz.',

@@ -213,6 +213,7 @@ export default {
   // ---- footer
   'foot': 'Timetable: {publisher}, {license}. {stations} stations, {connections} connections, {first} to {last}. Planned times only, no delays or engineering works. Check the trip in DB Navigator before you travel.',
   'foot.map': 'Map: Natural Earth (public domain).',
+  'foot.privacy': 'Privacy',
 
   // ---- units. {n} is a number
   'unit.h': 'h',

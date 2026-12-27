@@ -195,6 +195,7 @@ export default {
   // ---- footer
   'foot': 'Sefer saatleri: {publisher}, {license}. {stations} istasyon, {connections} bağlantı, {first} – {last}. Yalnızca planlanan saatler; gecikmeler ve yol çalışmaları yok. Yola çıkmadan önce yolculuğu DB Navigator uygulamasında kontrol edin.',
   'foot.map': 'Harita: Natural Earth (kamu malı).',
+  'foot.privacy': 'Gizlilik',
 
   // ---- units. {n} is a number
   'unit.h': 'sa',

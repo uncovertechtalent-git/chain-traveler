@@ -203,6 +203,7 @@ export default {
   // ---- footer
   'foot': 'Розклад: {publisher}, {license}. Станцій: {stations}, сполучень: {connections}, період {first} – {last}. Лише плановий час, без затримок і ремонтних робіт. Перед поїздкою перевірте маршрут у DB Navigator.',
   'foot.map': 'Карта: Natural Earth (суспільне надбання).',
+  'foot.privacy': 'Конфіденційність',
 
   // ---- units. {n} is a number
   'unit.h': 'год',

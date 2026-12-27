@@ -193,6 +193,7 @@ export default {
   // ---- footer
   'foot': 'Разписание: {publisher}, {license}. Гари: {stations}, връзки: {connections}, от {first} до {last}. Само планирани часове, без закъснения и ремонтни работи. Проверете пътуването в DB Navigator, преди да тръгнете.',
   'foot.map': 'Карта: Natural Earth (обществено достояние).',
+  'foot.privacy': 'Поверителност',
 
   // ---- units. {n} is a number
   'unit.h': 'ч',
