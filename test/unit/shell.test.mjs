@@ -9,8 +9,8 @@ import { fileURLToPath } from 'node:url';
 const app = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'app');
 const read = f => fs.readFileSync(path.join(app, f), 'utf8');
 // Every file of the app except the service worker, the data (laid out by the pipeline), the 404 page with its script,
-// and the Impressum, which is a page of its own and not needed offline.
-const NOT_SHELL = new Set(['sw.js', '404.html', 'notfound.js', 'impressum']);
+// and the Impressum and the privacy notice, which are pages of their own and not needed offline.
+const NOT_SHELL = new Set(['sw.js', '404.html', 'notfound.js', 'impressum', 'privacy']);
 function listShell(dir = '') {
   return fs.readdirSync(path.join(app, dir), { withFileTypes: true }).flatMap(d => {
     const rel = dir ? dir + '/' + d.name : d.name;
@@ -78,16 +78,19 @@ test('the locales hold no code that does anything: plain data only', () => {
   }
 });
 
-test('the Impressum page exists, has no script, no inline style and no event handler attributes', () => {
-  const html = read('impressum/index.html');
-  assert.match(read('index.html'), /href="impressum\/"/, 'the footer of index.html links the Impressum');
-  assert.ok(!/<script[\s>]/i.test(html), '<script>');
-  assert.ok(!/<style[\s>]/i.test(html), 'inline <style>');
-  assert.ok(!/\sstyle\s*=/i.test(html), 'style attribute');
-  assert.ok(!/\son[a-z]+\s*=/i.test(html), 'event handler attribute');
-  for (const m of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
-    if (/^mailto:/.test(m[1])) continue;
-    if (/^(https?:)?\/\//.test(m[1])) assert.fail('external resource: ' + m[1]);
-    assert.ok(fs.existsSync(path.join(app, m[1])), 'missing: ' + m[1]);
-  }
-});
+for (const [page, name] of [['impressum', 'Impressum'], ['privacy', 'privacy notice']]) {
+  test(`the ${name} page exists, has no script, no inline style and no event handler, and loads only our own files`, () => {
+    const html = read(page + '/index.html');
+    assert.ok(read('index.html').includes(`href="${page}/"`), 'the footer of index.html links the page');
+    assert.ok(!/<script[\s>]/i.test(html), '<script>');
+    assert.ok(!/<style[\s>]/i.test(html), 'inline <style>');
+    assert.ok(!/\sstyle\s*=/i.test(html), 'style attribute');
+    assert.ok(!/\son[a-z]+\s*=/i.test(html), 'event handler attribute');
+    for (const [, tag, url] of html.matchAll(/<([a-z0-9]+)\b[^>]*?\s(?:href|src)="([^"#]+)"/gi)) {
+      if (/^mailto:/.test(url)) continue;
+      // A link that the reader clicks may lead to another site from the privacy notice; nothing else may.
+      if (/^(https?:)?\/\//.test(url)) { assert.ok(page === 'privacy' && tag === 'a', 'external resource: ' + url); continue; }
+      assert.ok(fs.existsSync(path.join(app, url)), 'missing: ' + url);
+    }
+  });
+}

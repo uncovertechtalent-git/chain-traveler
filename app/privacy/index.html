@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy notice - Chain Traveler</title>
+<meta name="description" content="Privacy notice (Datenschutzerklärung) for chaintraveler.app under Article 13 GDPR.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Privacy notice</h1>
+    <p class="sub">Datenschutzerklärung for chaintraveler.app under Article 13 of the General Data Protection Regulation (GDPR). Updated 2026-12-27. <a href="/">Back to Chain Traveler</a></p>
+  </header>
+  <main>
+    <section class="card">
+      <p><strong>Short version.</strong> Chain Traveler has no account, no cookies, no analytics, and no advertising. Trips are planned on your device. Your position, your stations, and your trips are never sent to me or to anyone else by the app. The host receives your IP address to deliver the app and the timetable, and my access logs do not record it.</p>
+    </section>
+    <section class="card">
+      <h2 id="verantwortlicher">1. Who is responsible</h2>
+      <p>Verantwortlicher under Article 4(7) of the GDPR: Stephanus (Stefan) Coetzee, UncoverTechTalent, c/o ZeitRaum Braunschweig, Wilhelmstraße 74, 38100 Braunschweig, Germany. Email: <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a>. The same details are in the <a href="/impressum/">Impressum</a>.</p>
+    </section>
+    <section class="card">
+      <h2 id="location">2. Your position</h2>
+      <p>The app reads the position of your device only after you press a button for it and your browser has asked you. It does so in two places:</p>
+      <ul>
+      <li><strong>Use my location</strong> reads the position once and fills in the nearest station as your starting point. If your starting point came from your position and you have allowed the position for this site, the app reads it again without asking when you open the app or come back to it.</li>
+      <li><strong>Track my position</strong>, while you follow a trip, reads the position again and again until you switch it off or stop the trip. The app uses it to notice a missed train.</li>
+      </ul>
+      <p>The position itself is compared with the station list on your device. It is not stored and not sent. The name of the nearest station is kept in your browser as your last input (section 3). You can take the permission back at any time in your browser settings, and every function also works with a station you pick by name.</p>
+      <p>To find the position, your browser or device may ask a location service of its maker. That happens outside this app, under the maker's own privacy notice.</p>
+    </section>
+    <section class="card">
+      <h2 id="storage">3. What the app keeps on your device</h2>
+      <table>
+      <thead><tr><th>What</th><th>Why</th></tr></thead>
+      <tbody>
+      <tr><td>The timetable and the files of the app</td><td>So that the app works without a connection</td></tr>
+      <tr><td>Your last inputs: stations, date, time, length of a stop, minimum change, and whether the start came from your position</td><td>So that you do not type them again</td></tr>
+      <tr><td>The trip you are following, with station names and times</td><td>So that it is still there after you close the app</td></tr>
+      <tr><td>Language, light or dark theme, what you bring with you, and whether the map is shown</td><td>Your settings</td></tr>
+      </tbody>
+      </table>
+      <p>All of this stays in your browser. The app needs it to do what you ask of it, so no separate consent is required (§ 25 (2) no. 2 TDDDG). You delete it by clearing the data of this site in your browser settings.</p>
+    </section>
+    <section class="card">
+      <h2 id="hosting">4. Loading the app and the timetable: hosting and access logs</h2>
+      <p>Amazon CloudFront delivers the app from a private Amazon S3 bucket in the AWS Region Europe (Frankfurt). The provider is Amazon Web Services EMEA SARL, 38 Avenue John F. Kennedy, L-1855 Luxembourg. It works for me as a processor under the AWS Data Processing Addendum (Article 28 GDPR).</p>
+      <p>The app talks to this host only. It loads its own files and, when a newer one is there, the timetable. The timetable is the same file for everyone, so the request says nothing about your trip. To deliver a file, CloudFront receives your IP address and the details of your request. AWS sets how long it keeps the connection data it needs to run CloudFront. I have not configured that and cannot see it.</p>
+      <p>My own access log records, for each request: the date and time, the AWS edge location, the host name and path, the HTTP method and status, the bytes sent, the response times, the cache result, the protocol and its version, the content type, a request ID, the referring page, your browser's User-Agent string, and the country AWS derives from your IP address. The log never contains your IP address, your port, cookies, or the query string of the address.</p>
+      <p>I use the log to count visits and find errors. The legal basis is my legitimate interest in running the app and knowing whether it is used (Article 6(1)(f) GDPR). The log holds no IP address, it is deleted after a short time, and I build no profile of anyone.</p>
+      <p>A job on a server that I operate in Germany copies new log files and writes one statistics line per request: the path, the status, the method, page or file, human or bot with the bot's name, the country, the host name of the referring site, the cache result, the bytes, the time to first byte, the first 12 characters of the request ID, and whether the rest of the page was loaded too. It drops the User-Agent string and the full referrer. I publish totals from these lines on a <a href="https://grafana.scoetzee.de/public-dashboards/33fe3e497b5f42d7a21524f5af27cb66">public dashboard</a>.</p>
+    </section>
+    <section class="card">
+      <h2 id="dns">5. Name servers</h2>
+      <p>The name servers of chaintraveler.app run on Amazon Route 53, also operated by AWS. When your device looks up the address of the app, your resolver asks them.</p>
+    </section>
+    <section class="card">
+      <h2 id="email">6. Email</h2>
+      <p>If you write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a>, I receive your address, the message, and the time you sent it. I use them to answer you. The legal basis is Article 6(1)(f) GDPR, my interest in answering the people who write to me, and Article 6(1)(b) where you ask about a contract. I keep the message as long as I need it to handle your request, and longer only where a legal retention duty applies. Mail for this address is handled by mailbox.org, a service of Heinlein Hosting GmbH, Berlin, Germany. Its servers are in Germany. I read it there and through a mail program on a server that I operate in Germany. Mail moved to mailbox.org on 2026-12-07; older messages are also in a mailbox at Google until I close it.</p>
+      <p>That server is backed up to storage of mine in Germany and, encrypted, to Amazon Web Services in Frankfurt. The backups can hold parts of a message, such as the addresses, the subject, and the first lines, for some time after I delete it.</p>
+      <p>I use an AI assistant, Claude by Anthropic, for some of this work, such as sorting messages and drafting answers. It can read the mailbox for this. Anthropic Ireland, Limited is the contracting company, and the data is stored in the United States. I read and send every answer myself.</p>
+    </section>
+    <section class="card">
+      <h2 id="recipients">7. Recipients and transfers outside the EU</h2>
+      <p>The European Commission found that the United States ensures an adequate level of protection for organisations on the <a href="https://www.dataprivacyframework.gov/list">Data Privacy Framework List</a> (<a href="https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj/eng">Implementing Decision (EU) 2023/1795</a>, Article 1).</p>
+      <table>
+      <thead><tr><th>Recipient</th><th>Role</th><th>Safeguard for transfers to the USA</th></tr></thead>
+      <tbody>
+      <tr><td>Amazon Web Services EMEA SARL (Luxembourg) with Amazon Web Services, Inc. (USA): CloudFront, S3, Route 53, and the encrypted backups of my server (section 6)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Amazon Web Services, Inc. is a covered entity of Amazon.com, Inc., status Active on 2026-10-19. The AWS Service Terms also include the Standard Contractual Clauses.</td></tr>
+      <tr><td>Heinlein Hosting GmbH (Germany): mail with mailbox.org</td><td>Processor</td><td>No transfer: the servers are in Germany.</td></tr>
+      <tr><td>Google (mail that arrived before 2026-12-07)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Google LLC, status Active on 2026-10-19.</td></tr>
+      <tr><td>Anthropic (AI assistant for email)</td><td>Recipient</td><td>Anthropic's privacy policy names adequacy decisions and the Standard Contractual Clauses.</td></tr>
+      </tbody>
+      </table>
+      <p>I sell no data and pass none on for advertising.</p>
+    </section>
+    <section class="card">
+      <h2 id="retention">8. How long data is kept</h2>
+      <table>
+      <thead><tr><th>Data</th><th>Where</th><th>Kept</th></tr></thead>
+      <tbody>
+      <tr><td>Your position</td><td>Your device, while the app uses it</td><td>Not stored</td></tr>
+      <tr><td>Inputs, settings, timetable, and the trip you follow</td><td>Your browser</td><td>Until you delete them. The app replaces an old timetable itself</td></tr>
+      <tr><td>IP address and request details</td><td>AWS CloudFront</td><td>Set by AWS (section 4)</td></tr>
+      <tr><td>Raw access log without IP address</td><td>Amazon S3</td><td>30 days</td></tr>
+      <tr><td>Copy of the raw log</td><td>My server in Germany</td><td>Up to 32 days</td></tr>
+      <tr><td>Statistics lines without User-Agent and full referrer</td><td>My server in Germany</td><td>90 days</td></tr>
+      <tr><td>Email</td><td>mailbox.org, my server in Germany, its backups, and the old Google mailbox</td><td>As long as needed to handle your request; in the backups until older ones are deleted (section 6)</td></tr>
+      </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <h2 id="rights">9. Your rights</h2>
+      <p>You have the right to access your data (Article 15 GDPR), to have it corrected (Article 16), erased (Article 17), or restricted (Article 18), to receive it in a portable format (Article 20), and to object (Article 21). Where I process data under Article 6(1)(f), you can object at any time on grounds relating to your particular situation (Article 21(1)). Write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a> to use any of these rights.</p>
+      <p>I cannot see what the app keeps on your device, and my logs hold nothing that I could match to you. If I hold other data about you, such as an email, Articles 15 to 20 apply to it in full.</p>
+    </section>
+    <section class="card">
+      <h2 id="complaint">10. Complaint to a supervisory authority</h2>
+      <p>You have the right to lodge a complaint with a data protection authority (Article 77 GDPR), in particular in the Member State where you live, where you work, or where the alleged infringement took place. The authority responsible for me is <a href="https://www.lfd.niedersachsen.de/">Der Landesbeauftragte für den Datenschutz Niedersachsen</a>, Prinzenstraße 5, 30159 Hannover, Germany (postal address: Postfach 221, 30002 Hannover). Its <a href="https://www.lfd.niedersachsen.de/startseite/beschwerde/beschwerdeformular-191364.html">complaint form</a> is online.</p>
+    </section>
+    <section class="card">
+      <h2 id="provision">11. Required data and automated decisions</h2>
+      <p>Your browser sends your IP address and the details of your request because the technology needs them to deliver the app. Without them the app cannot reach you. No law and no contract requires you to give me any other data, and you can use the app without allowing your position. I use no automated decision-making and no profiling (Article 22 GDPR).</p>
+    </section>
+    <section class="card">
+      <h2 id="changes">12. Changes</h2>
+      <p>This notice was last updated on 2026-12-27. I update it when the way this app handles data changes.</p>
+    </section>
+  </main>
+</div>
+</body>
+</html>
