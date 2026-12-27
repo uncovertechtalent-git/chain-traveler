@@ -48,7 +48,7 @@
     <section class="card">
       <h2 id="hosting">4. Loading the app and the timetable: hosting and access logs</h2>
       <p>Amazon CloudFront delivers the app from a private Amazon S3 bucket in the AWS Region Europe (Frankfurt). The provider is Amazon Web Services EMEA SARL, 38 Avenue John F. Kennedy, L-1855 Luxembourg. It works for me as a processor under the AWS Data Processing Addendum (Article 28 GDPR).</p>
-      <p>The app talks to this host only. It loads its own files and, when a newer one is there, the timetable. The timetable is the same file for everyone, so the request says nothing about your trip. To deliver a file, CloudFront receives your IP address and the details of your request. AWS sets how long it keeps the connection data it needs to run CloudFront. I have not configured that and cannot see it.</p>
+      <p>The app talks to this host only. It loads its own files and, when a newer one is there, the timetable. The timetable is the same file for everyone, so the request says nothing about your trip. To deliver a file, CloudFront receives your IP address and the details of your request. The legal basis is my legitimate interest in delivering the app you asked for (Article 6(1)(f) GDPR). AWS sets how long it keeps the connection data it needs to run CloudFront. I have not configured that and cannot see it.</p>
       <p>My own access log records, for each request: the date and time, the AWS edge location, the host name and path, the HTTP method and status, the bytes sent, the response times, the cache result, the protocol and its version, the content type, a request ID, the referring page, your browser's User-Agent string, and the country AWS derives from your IP address. The log never contains your IP address, your port, cookies, or the query string of the address.</p>
       <p>I use the log to count visits and find errors. The legal basis is my legitimate interest in running the app and knowing whether it is used (Article 6(1)(f) GDPR). The log holds no IP address, it is deleted after a short time, and I build no profile of anyone.</p>
       <p>A job on a server that I operate in Germany copies new log files and writes one statistics line per request: the path, the status, the method, page or file, human or bot with the bot's name, the country, the host name of the referring site, the cache result, the bytes, the time to first byte, the first 12 characters of the request ID, and whether the rest of the page was loaded too. It drops the User-Agent string and the full referrer. I publish totals from these lines on a <a href="https://grafana.scoetzee.de/public-dashboards/33fe3e497b5f42d7a21524f5af27cb66">public dashboard</a>.</p>
@@ -60,8 +60,8 @@
     <section class="card">
       <h2 id="email">6. Email</h2>
       <p>If you write to <a href="mailto:stefan@uncovertechtalent.com">stefan@uncovertechtalent.com</a>, I receive your address, the message, and the time you sent it. I use them to answer you. The legal basis is Article 6(1)(f) GDPR, my interest in answering the people who write to me, and Article 6(1)(b) where you ask about a contract. I keep the message as long as I need it to handle your request, and longer only where a legal retention duty applies. Mail for this address is handled by mailbox.org, a service of Heinlein Hosting GmbH, Berlin, Germany. Its servers are in Germany. I read it there and through a mail program on a server that I operate in Germany. Mail moved to mailbox.org on 2026-12-07; older messages are also in a mailbox at Google until I close it.</p>
-      <p>The mail program's data is backed up to storage of mine in Germany and, encrypted, to Amazon Web Services in Frankfurt. The backups can hold parts of a message, such as the addresses, the subject, and the first lines, for at most eighteen months after I delete it.</p>
-      <p>I use an AI assistant, Claude by Anthropic, for some of this work, such as sorting messages and drafting answers. It can read the mailbox for this. Its session logs on my computer can quote a message. Anthropic Ireland, Limited is the contracting company, and the data is stored in the United States. On 2026-12-27 the account setting that lets Anthropic train its models on these sessions was off. With it off, Anthropic states that it keeps a session for 30 days. Its own privacy policy applies. I read and send every answer myself.</p>
+      <p>So that I can restore it after a loss (Article 6(1)(f) GDPR), the mail program's data is backed up to storage of mine in Germany and, encrypted, to Amazon Web Services in Frankfurt. The backups can hold parts of a message, such as the addresses, the subject, and the first lines, for at most eighteen months after I delete it.</p>
+      <p>I use an AI assistant, Claude by Anthropic, for some of this work, such as sorting messages and drafting answers. It can read the mailbox for this. Its session logs on my computer can quote a message. They stay there and in the backups of the computer, in Germany, as long as I need them for my work. Anthropic Ireland, Limited is the contracting company, and the data is stored in the United States. On 2026-12-27 the account setting that lets Anthropic train its models on these sessions was off. With it off, <a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data">Anthropic states</a> that it keeps a session for 30 days, and longer in cases it names there, such as a breach of its usage rules. Its own privacy policy applies. I read and send every answer myself.</p>
     </section>
     <section class="card">
       <h2 id="recipients">7. Recipients and transfers outside the EU</h2>
@@ -69,9 +69,9 @@
       <table>
       <thead><tr><th>Recipient</th><th>Role</th><th>Safeguard for transfers to the USA</th></tr></thead>
       <tbody>
-      <tr><td>Amazon Web Services EMEA SARL (Luxembourg) with Amazon Web Services, Inc. (USA): CloudFront, S3, Route 53, and the encrypted backups of my server (section 6)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Amazon Web Services, Inc. is a covered entity of Amazon.com, Inc., status Active on 2026-10-19. The AWS Service Terms also include the Standard Contractual Clauses.</td></tr>
+      <tr><td>Amazon Web Services EMEA SARL (Luxembourg) with Amazon Web Services, Inc. (USA): CloudFront, S3, Route 53, and the encrypted backups of my mail program's data (section 6)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Amazon Web Services, Inc. is a covered entity of Amazon.com, Inc., status Active on 2026-10-19. The AWS Service Terms also include the Standard Contractual Clauses.</td></tr>
       <tr><td>Heinlein Hosting GmbH (Germany): mail with mailbox.org</td><td>Processor</td><td>No transfer: the servers are in Germany.</td></tr>
-      <tr><td>Google (mail that arrived before 2026-12-07)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Google LLC, status Active on 2026-10-19.</td></tr>
+      <tr><td>Google (mail from before 2026-12-07)</td><td>Processor</td><td>EU-U.S. Data Privacy Framework: Google LLC, status Active on 2026-10-19.</td></tr>
       <tr><td>Anthropic Ireland, Limited (Ireland), with Anthropic, PBC (USA): AI assistant for email</td><td>Controller for its own service, under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a></td><td>Section 5 of that policy: adequacy decisions, and the Standard Contractual Clauses where there is none.</td></tr>
       </tbody>
       </table>
@@ -88,9 +88,10 @@
       <tr><td>Raw access log without IP address</td><td>Amazon S3</td><td>30 days</td></tr>
       <tr><td>Copy of the raw log</td><td>My server in Germany</td><td>Up to 32 days</td></tr>
       <tr><td>Statistics lines without User-Agent and full referrer</td><td>My server in Germany</td><td>90 days</td></tr>
-      <tr><td>Email</td><td>mailbox.org, my computer and my server in Germany, and the old Google mailbox</td><td>As long as needed to handle your request (section 6)</td></tr>
-      <tr><td>Parts of an email in backups</td><td>My storage in Germany, and Amazon Web Services in Frankfurt</td><td>At most eighteen months after I delete the email</td></tr>
-      <tr><td>Email that the AI assistant worked on</td><td>Anthropic</td><td>30 days while the training setting is off, as Anthropic states (section 6)</td></tr>
+      <tr><td>Email</td><td>mailbox.org, my server in Germany, and the old Google mailbox</td><td>As long as needed to handle your request (section 6)</td></tr>
+      <tr><td>Parts of an email in the mail program's backups</td><td>My storage in Germany, and Amazon Web Services in Frankfurt</td><td>At most eighteen months after I delete the email</td></tr>
+      <tr><td>Email that the AI assistant worked on</td><td>Anthropic</td><td>30 days while the training setting is off, longer in the cases Anthropic names (section 6)</td></tr>
+      <tr><td>Quotes from an email in the assistant's session logs</td><td>My computer and its backups, in Germany</td><td>As long as I need the logs for my work</td></tr>
       </tbody>
       </table>
     </section>
