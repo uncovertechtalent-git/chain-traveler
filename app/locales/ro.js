@@ -202,6 +202,7 @@ export default {
   // ---- footer
   'foot': 'Orar: {publisher}, {license}. Gări: {stations}, conexiuni: {connections}, perioada {first} – {last}. Doar ore planificate, fără întârzieri sau lucrări pe linie. Verificați călătoria în DB Navigator înainte de plecare.',
   'foot.map': 'Harta: Natural Earth (domeniu public).',
+  'foot.privacy': 'Confidențialitate',
 
   // ---- units. {n} is a number
   'unit.h': 'h',

@@ -193,6 +193,7 @@ export default {
   // ---- footer
   'foot': 'Horarios: {publisher}, {license}. {stations} estaciones, {connections} conexiones, del {first} al {last}. Solo horas previstas, sin retrasos ni obras. Comprueba el viaje en DB Navigator antes de salir.',
   'foot.map': 'Mapa: Natural Earth (dominio público).',
+  'foot.privacy': 'Privacidad',
 
   // ---- units. {n} is a number
   'unit.h': 'h',
